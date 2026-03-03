@@ -1,0 +1,99 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 22px;
+}
+
+.navbar .nav-link {
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #0d6efd;
+}
+.hero {
+    background: linear-gradient(to right, #ffffff, #e9f2ff);
+    padding: 60px 0;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.hero button {
+    padding: 10px 20px;
+}
+.bg-light i {
+    transition: 0.3s;
+}
+
+.bg-light i:hover {
+    transform: scale(1.2);
+    color: #0d6efd;
+}
+
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card h6 {
+    font-weight: bold;
+}
+.btn-primary {
+    border-radius: 25px;
+}
+
+.btn-primary:hover {
+    background-color: #084298;
+}
+
+/* ====== BRAND SECTION ====== */
+.brand span {
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.brand span:hover {
+    color: #0d6efd;
+    transform: scale(1.1);
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background: #1c1c1c;
+    color: white;
+}
+
+footer h5, footer h6 {
+    color: #0d6efd;
+}
+
+footer ul li {
+    margin-bottom: 5px;
+}
+
+footer ul li:hover {
+    color: #0d6efd;
+    cursor: pointer;
+}
+
+footer hr {
+    border-color: #444;
+}
